@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UmiGuide</string>
+    <string name="tab_chat">Sohbet</string>
+    <string name="tab_map">Harita</string>
+    <string name="chat_hint">Bir yer hakkında sorun…</string>
+    <string name="search_hint">Konum ara…</string>
+    <string name="show_on_map">Haritada Göster</string>
+    <string name="my_location">Konumum</string>
+    <string name="error_api">API hatası oluştu. Lütfen tekrar deneyin.</string>
+    <string name="error_no_api_key">Gemini API anahtarı ayarlanmamış.</string>
+    <string name="welcome_message">Merhaba! Ben UmiGuide, seyahat asistanınız. Gitmek istediğiniz yerler hakkında sorular sorabilirsiniz.</string>
+</resources>
