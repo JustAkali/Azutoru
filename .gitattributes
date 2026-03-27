@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Gradle wrapper binary - prevent line ending corruption
+android-app/gradle/wrapper/gradle-wrapper.jar binary
